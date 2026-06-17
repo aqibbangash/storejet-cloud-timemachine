@@ -1,0 +1,18 @@
+# NEVER commit vendor firmware or any built images (Transcend copyright + huge)
+*.img
+*.img.unsigned
+*.SIGNED.img
+firmware/
+configuration.xml
+
+# build/work artifacts
+.tmwork/
+build/
+extracted/
+rootfs/
+ex/
+*.tar
+!customer.tar.example
+
+# OS cruft
+.DS_Store
